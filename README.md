@@ -1,4 +1,4 @@
-# Restore the ChatGPT Dot's  Computer from the Dot's browser
+# Restore the ChatGPT dot's  Computer from the dot's browser
 
 ## Quick fix
 
@@ -143,4 +143,4 @@ An X11 desktop combines the X server, the window manager, the panel and desktop 
 
 1. **The session lifecycle** remains tied to the browser. To keep the desktop running after closing the browser, the `activate.sock` protocol used by `cloud-agent-desktop` would need to be reverse-engineered.
 2. On first launch, `xfce4-panel` may display an empty panel if it has no configuration. To add a taskbar plugin, right-click the panel and choose **Panel > Add New Items**.
-3. What about OpenAI? Although their actions disappointed me, I continued using GPT because Anthropic had banned my Claude account.# Restore the ChatGPT Dot's  Computer from the Dot's browser
+3. What about OpenAI? Although their actions disappointed me, I continued using GPT because Anthropic had banned my Claude account.# Restore the ChatGPT dot's  Computer from the dot's browser
